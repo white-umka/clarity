@@ -43,11 +43,11 @@ func Render(asciiArt [][]string) (tgbotapi.FileBytes, error) {
 	imgHeight := int(float64(rows)*lineHeight) + 20
 
 	dc := gg.NewContext(imgWidth, imgHeight)
-	dc.SetRGB(1, 1, 1)
+	dc.SetRGB(0, 0, 0)
 	dc.Clear()
 
 	dc.SetFontFace(face)
-	dc.SetRGB(0, 0, 0)
+	dc.SetRGB(1, 1, 1)
 
 	for y, row := range asciiArt {
 		line := strings.Join(row, "")
