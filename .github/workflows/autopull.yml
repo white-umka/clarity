@@ -1,0 +1,12 @@
+name: autopull
+
+on:
+  push:
+     branches: [test]
+
+jobs:
+  pull-to-server:
+    runs-on: self-hosted
+    steps:
+    - name: pull new version of branch 'test'
+      run: cd /home/clarity && git pull origin test && ./start.sh
