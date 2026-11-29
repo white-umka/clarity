@@ -15,7 +15,7 @@ import (
 
 
 func handleStart(bot *tgbotapi.BotAPI, msg *tgbotapi.Message) tgbotapi.MessageConfig {
-	reply := tgbotapi.NewMessage(msg.Chat.ID, "привет, этот текст был автоматически запулен через github actions")
+	reply := tgbotapi.NewMessage(msg.Chat.ID, "привет, тест для новой функции сжатия изображения")
 	return reply
 }
 
