@@ -15,7 +15,7 @@ import (
 
 
 func handleStart(bot *tgbotapi.BotAPI, msg *tgbotapi.Message) tgbotapi.MessageConfig {
-	reply := tgbotapi.NewMessage(msg.Chat.ID, "привет, тест для новой функции сжатия изображения")
+	reply := tgbotapi.NewMessage(msg.Chat.ID, "привет, тест новой системы яркости")
 	return reply
 }
 

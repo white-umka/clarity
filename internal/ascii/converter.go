@@ -131,21 +131,35 @@ func Resize(img image.Image, targetWidth int) image.Image {
 }
 
 
-func GetCharForBrightness(brightness float64) string { // 1 - черный, 100 - белый
-    switch {
-    case brightness > 90:
-        return "@"  
-    case brightness > 80:
-        return "0"  
-    case brightness > 65:
-        return "O"
-    case brightness > 45:
-        return "o"
-    case brightness > 30:
-        return "*"
-    case brightness > 15:
-        return "."
-    default:
-        return " "  
-    }
+func GetCharForBrightness(brightness float64) string { // 0 - черный, 100 - белый
+	switch {
+	case brightness > 93:
+		return "@"
+	case brightness > 86:
+		return "#"
+	case brightness > 79:
+		return "%"
+	case brightness > 72:
+		return "8"
+	case brightness > 65:
+		return "0"
+	case brightness > 58:
+		return "O"
+	case brightness > 50:
+		return "o"
+	case brightness > 42:
+		return "+"
+	case brightness > 34:
+		return "="
+	case brightness > 26:
+		return "*"
+	case brightness > 18:
+		return ":"
+	case brightness > 11:
+		return "-"
+	case brightness > 5:
+		return "."
+	default:
+		return " "
+	}
 }
